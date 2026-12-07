@@ -1,1 +1,1 @@
-V0.8: Back up workspace first. Replace files in existing repository root. Keep same URL. Close and reopen after deployment. No AI engine. Australian spelling coverage is partial.
+V0.9: Back up your workspace, replace all six files in the existing repository, deploy, then reopen online. Recovery is local and not a substitute for backups.

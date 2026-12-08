@@ -1,4 +1,4 @@
-const CACHE = 'creatives-quill-v10rc1-hotfix1';
+const CACHE = 'creatives-quill-v10rc2';
 const ROOT = self.registration.scope;
 const FILES = ['index.html','engine.js','manifest.webmanifest','icon-192.png','icon-512.png'].map(p => new URL(p, ROOT).href);
 self.addEventListener('install', event => {
